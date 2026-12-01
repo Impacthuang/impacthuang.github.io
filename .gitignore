@@ -11,3 +11,6 @@ desktop.ini
 *.swo
 .claude/settings.local.json
 _site/
+
+# Python packages (never part of the site)
+*.whl
