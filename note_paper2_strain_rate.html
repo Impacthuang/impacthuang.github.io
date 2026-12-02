@@ -109,8 +109,8 @@
           <li><a href="#abstract">Abstract</a></li>
           <li><a href="#s1">1. The question this paper asks</a></li>
           <li><a href="#s2">2. Two derivatives of one function</a></li>
-          <li><a href="#s3">3. What &ldquo;equilibrium&rdquo; actually constrains</a></li>
-          <li><a href="#s4">4. Why the velocity difference persists</a></li>
+          <li><a href="#s3">3. What the equilibrium check actually constrains</a></li>
+          <li><a href="#s4">4. The price of a varying strain-rate</a></li>
           <li><a href="#s5">5. The paper&rsquo;s own evidence</a></li>
           <li><a href="#s6">6. Why it matters</a></li>
           <li><a href="#s7">7. Takeaway</a></li>
@@ -124,7 +124,7 @@
         <div class="na-abstract" id="abstract">
           <div class="na-ab-label">Reading guide</div>
           <p>
-            Classical <a href="note_shpb.html" class="term">SHPB</a> practice shapes every test so that the strain-rate stays as close to constant as possible, because rate-dependent strength is conventionally reported at a single nominal rate. Paper 2 asks a more basic question: does the test actually need that? It shows, both by deriving the mechanics and by testing the claim against real records, that a specimen can be in dynamic stress equilibrium while its instantaneous strain-rate is still changing, and that deliberately keeping such varying-rate data, rather than discarding it, produces a better flow stress characterization. This guide is meant to be readable without the original paper open: it restates the paper&rsquo;s core finding, adds the underlying continuum-mechanics argument for <em>why</em> it is true, and points to the figures in the paper that show it experimentally.
+            Classical <a href="note_shpb.html" class="term">SHPB</a> practice shapes every test so that the strain-rate stays as close to constant as possible, because rate-dependent strength is conventionally reported at a single nominal rate. Paper 2 asks a more basic question: does the test actually need that? Its records show that a specimen can pass the stress equilibrium check while its instantaneous strain-rate is still changing, and that deliberately keeping such varying-rate data, rather than discarding it, produces a better flow stress characterization. This guide is meant to be readable without the original paper open: it restates the paper&rsquo;s core finding, adds a continuum-mechanics argument for <em>why</em> it is true (the argument is not in the paper itself), states the small price a varying strain-rate carries, and points to the figures in the paper that show it experimentally.
           </p>
         </div>
         <p class="na-keywords"><strong>Keywords:</strong> stress equilibrium; strain-rate; SHPB; Lagrangian coordinate; flow stress; data qualification</p>
@@ -147,40 +147,48 @@
         </ul>
         <div class="na-eq">\[ \dot\varepsilon(X,t) = \frac{\partial v}{\partial X}, \qquad a(X,t) = \frac{\partial v}{\partial t} \tag{1} \]</div>
         <p>
-          These are two different partial derivatives of the same two-variable function. Nothing about calculus links them: one being zero at a point places no constraint on the other. Whatever relationship strain-rate and acceleration turn out to have in a real SHPB test has to come from the physics of the specimen, not from the definitions themselves.
+          These are two different partial derivatives of the same two-variable function. They are linked only through the order of differentiation:
+        </p>
+        <div class="na-eq">\[ \frac{\partial \dot\varepsilon}{\partial t} = \frac{\partial a}{\partial X} \tag{2} \]</div>
+        <p>
+          The strain-rate at a material point changes in time exactly when the acceleration varies along the specimen. A uniform acceleration, however large, leaves the strain-rate unchanged; a strain-rate that changes in time needs the two ends of the specimen to accelerate differently. Which of these the SHPB equilibrium check rules out is a question about the physics of the specimen, taken up next.
         </p>
 
-        <h2 id="s3">3. What &ldquo;equilibrium&rdquo; actually constrains</h2>
+        <h2 id="s3">3. What the equilibrium check actually constrains</h2>
         <p>
           The physics comes from the equation of motion for a one-dimensional bar, written for the same material point:
         </p>
-        <div class="na-eq">\[ \rho_0\,\frac{\partial v}{\partial t} = \frac{\partial P}{\partial X} \tag{2} \]</div>
+        <div class="na-eq">\[ \rho_0\,\frac{\partial v}{\partial t} = \frac{\partial P}{\partial X} \tag{3} \]</div>
         <p>
-          where \(P(X,t)\) is the nominal (engineering) stress and \(\rho_0\) the material density. This equation says exactly what most SHPB discussions leave implicit: acceleration at a point is caused by a stress <em>gradient</em> at that point, not by the stress itself. &ldquo;Dynamic stress equilibrium,&rdquo; the condition SHPB practice checks with the force-balance measure of Eq. (4) in the <a href="note_shpb.html#s4" class="term">SHPB note</a>, means the stress is uniform along \(X\) at a given instant, \(\partial P/\partial X \approx 0\). Substituted into Eq. (2), that gives:
+          where \(P(X,t)\) is the nominal (engineering) stress and \(\rho_0\) the material density. Acceleration at a point is caused by a stress <em>gradient</em> at that point, not by the stress itself. If the stress were exactly uniform along the specimen, \(\partial P/\partial X = 0\) everywhere, every point would have zero acceleration, and by Eq. (2) the strain-rate could not change. Perfect stress uniformity and a varying strain-rate cannot coexist.
         </p>
-        <div class="na-eq">\[ \frac{\partial P}{\partial X} \approx 0 \;\;\Longrightarrow\;\; a(X,t) = \frac{\partial v}{\partial t} \approx 0 \quad \text{for every } X \tag{3} \]</div>
         <p>
-          Equilibrium pins down acceleration, and only acceleration. It says the velocity field has, at that instant, stopped evolving in time. It says nothing at all about whether the field is flat in space, i.e. whether \(\partial v/\partial X\) is zero. Those are the two derivatives from Section 2, and Eq. (3) only ever touches one of them.
+          But no SHPB test measures the stress inside the specimen. What it checks, with the force-balance measure of Eq. (4) in the <a href="note_shpb.html#s4" class="term">SHPB note</a>, is that the stresses on the two faces agree. Integrating Eq. (3) along the specimen shows what that check constrains:
+        </p>
+        <div class="na-eq">\[ P(L_0,t) - P(0,t) = \rho_0 \int_0^{L_0} a(X,t)\,\mathrm{d}X \tag{4} \]</div>
+        <p>
+          Balanced faces mean that the <em>mean</em> acceleration of the specimen is small. The change of strain-rate depends on something else. With the specimen deforming uniformly, \(\dot\varepsilon \approx (v_1 - v_2)/L_0\), where \(v_1\) and \(v_2\) are the velocities of the incident-bar and transmitter-bar faces, so
+        </p>
+        <div class="na-eq">\[ \frac{\mathrm{d}\dot\varepsilon}{\mathrm{d}t} \approx \frac{a_1 - a_2}{L_0} \tag{5} \]</div>
+        <p>
+          which is the <em>difference</em> of the end accelerations. If the two faces accelerate by equal amounts in opposite directions, the mean acceleration is zero and the faces stay balanced, while the strain-rate changes as fast as \(2a_1/L_0\). The equilibrium check and a constant strain-rate are therefore independent conditions.
         </p>
 
-        <h2 id="s4">4. Why the velocity difference persists</h2>
+        <h2 id="s4">4. The price of a varying strain-rate</h2>
         <p>
-          The two ends of the specimen move at velocities \(v_1(t)\) (incident-bar face) and \(v_2(t)\) (transmitter-bar face). These are boundary conditions imposed from outside, set by the striker velocity and the wave transmitted through the bars, exactly the quantities used in the SHPB note&rsquo;s <a href="note_shpb.html#s3" class="term">data-reduction equations</a>. Nothing about the specimen&rsquo;s internal state can make \(v_1\) equal \(v_2\); the specimen can only decide how the velocity is distributed <em>between</em> them.
+          Balanced faces do not mean a uniform stress inside. Keep the velocity linear along the specimen (uniform deformation), so that the acceleration also varies linearly from \(a_1\) to \(a_2\), and take the faces balanced, \(a_1 = -a_2 = L_0\ddot\varepsilon/2\). Integrating Eq. (3) then gives a stress that is parabolic along \(X\): equal at the two faces, and different in the middle by
+        </p>
+        <div class="na-eq">\[ \Delta P_\mathrm{mid} = \frac{\rho_0 L_0^2\,\ddot\varepsilon}{8}, \qquad \overline{\Delta P} = \frac{\rho_0 L_0^2\,\ddot\varepsilon}{12} \tag{6} \]</div>
+        <p>
+          at mid-length and on average over the length. The second expression is the axial part of the classical inertia correction of Davies and Hunter (1963), derived from an energy balance with the same linear velocity field; Malinowski and Klepaczko (1986) extended it to include friction. So the price of a varying strain-rate is known, and it is small for short specimens. As an illustration, for a copper alloy (\(\rho_0 \approx 8900\) kg/m&sup3;), a 5 mm specimen and a flow stress of 500 MPa, the average non-uniformity stays within a 5% tolerance for \(|\ddot\varepsilon|\) up to about \(10^9\) s&#8315;&sup2;, as long as the strain-rate changes slowly compared with the time a wave needs to cross the specimen (about a microsecond here).
         </p>
         <div class="na-note">
           <p>
-            <strong>The picture to hold onto:</strong> once the internal velocity profile&rsquo;s <em>shape</em> stops changing in time, every point has zero acceleration (equilibrium, Eq. (3)) even though the profile still ramps from \(v_1\) to \(v_2\) across the length \(L_0\) (a nonzero strain-rate). A frozen straight line is not a flat line.
+            <strong>The picture to hold onto:</strong> during a varying-rate test the velocity profile in the specimen stays a straight line but tilts about its middle, like a seesaw (Figure 1). The faces accelerate in opposite directions, the mean acceleration stays near zero so the faces remain balanced, and the slope, which is the strain-rate, keeps changing. The only cost is the small inertial non-uniformity of Eq. (6).
           </p>
         </div>
-        <p>
-          Figure 1 puts the two snapshots side by side. Early in loading, the internal profile is still reshaping itself, so somewhere along \(X\) the velocity is still changing with time: acceleration is nonzero and the specimen is not yet in equilibrium. Once the reverberating wave has smoothed the profile into a shape that itself stops changing, the specimen enters the equilibrium window: acceleration is zero everywhere, but the frozen profile still runs from \(v_1\) down to \(v_2\), so it still has a slope. That slope is exactly the strain-rate:
-        </p>
-        <div class="na-eq">\[ \dot\varepsilon(t) \approx \frac{v_1(t) - v_2(t)}{L_0} \tag{4} \]</div>
-        <p>
-          If \(v_1(t)\) and \(v_2(t)\) themselves drift slowly compared with the time a wave needs to cross the short specimen, the frozen profile can re-settle to the new boundary values almost as fast as they change, so the specimen can stay inside the equilibrium window while Eq. (4) keeps producing a slowly varying, non-constant strain-rate. Equilibrium is a statement about the profile&rsquo;s shape being stationary at each instant; it is silent on whether the boundary values it stretches between are themselves fixed.
-        </p>
         <figure class="fp-fig" style="margin:26px 0;">
-          <svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Velocity profile v of X inside the specimen at two instants: an early, still-evolving curved profile, and the later equilibrium-window profile, a straight frozen line running from v1 to v2.">
+          <svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Velocity profile v of X inside the specimen at two instants: both straight lines crossing at mid-length; the later one is steeper, so the strain-rate has increased while the mean velocity is unchanged.">
             <rect x="0" y="0" width="760" height="300" fill="none"/>
             <!-- axes -->
             <line x1="90" y1="20" x2="90" y2="190" stroke="#33475b" stroke-width="1.5"/>
@@ -189,22 +197,27 @@
             <text x="700" y="212" text-anchor="end" font-size="12" fill="#33475b">X (incident &#8594; transmitter)</text>
             <text x="98" y="204" font-size="11" fill="#33475b">0</text>
             <text x="686" y="204" font-size="11" fill="#33475b">L&#8320;</text>
-            <!-- early, non-equilibrium profile: curved, dashed -->
-            <path d="M 90 60 C 260 40, 340 110, 430 95 C 540 78, 620 130, 690 118" fill="none" stroke="#0b7285" stroke-width="2.5" stroke-dasharray="6,5"/>
-            <!-- equilibrium profile: straight line from v1 to v2 -->
-            <line x1="90" y1="55" x2="690" y2="150" stroke="#0b1c34" stroke-width="3"/>
-            <!-- markers -->
-            <circle cx="90" cy="55" r="4" fill="#0b1c34"/>
-            <circle cx="690" cy="150" r="4" fill="#0b1c34"/>
-            <text x="60" y="52" font-size="12" fill="#0b1c34">v&#8321;</text>
-            <text x="700" y="154" font-size="12" fill="#0b1c34">v&#8322;</text>
+            <!-- profile at t: solid -->
+            <line x1="90" y1="75" x2="690" y2="145" stroke="#0b1c34" stroke-width="3"/>
+            <!-- profile at t + dt: dashed, steeper, same midpoint -->
+            <line x1="90" y1="45" x2="690" y2="175" stroke="#0b7285" stroke-width="2.5" stroke-dasharray="6,5"/>
+            <circle cx="390" cy="110" r="4" fill="#33475b"/>
+            <!-- end accelerations -->
+            <line x1="104" y1="72" x2="104" y2="52" stroke="#c0392b" stroke-width="2"/>
+            <polygon points="104,46 99,55 109,55" fill="#c0392b"/>
+            <text x="114" y="60" font-size="12" fill="#c0392b">a&#8321;</text>
+            <line x1="676" y1="148" x2="676" y2="168" stroke="#c0392b" stroke-width="2"/>
+            <polygon points="676,174 671,165 681,165" fill="#c0392b"/>
+            <text x="656" y="186" font-size="12" fill="#c0392b">a&#8322;</text>
+            <text x="60" y="78" font-size="12" fill="#0b1c34">v&#8321;</text>
+            <text x="700" y="149" font-size="12" fill="#0b1c34">v&#8322;</text>
             <!-- legend -->
             <line x1="90" y1="235" x2="125" y2="235" stroke="#0b1c34" stroke-width="3"/>
-            <text x="132" y="239" font-size="12" fill="#33475b">equilibrium window: frozen, a &#8776; 0 everywhere, &#603;&#775; &#8800; 0</text>
+            <text x="132" y="239" font-size="12" fill="#33475b">time t: slope = strain-rate</text>
             <line x1="90" y1="260" x2="125" y2="260" stroke="#0b7285" stroke-width="2.5" stroke-dasharray="6,5"/>
-            <text x="132" y="264" font-size="12" fill="#33475b">early loading: shape still evolving, a &#8800; 0 somewhere</text>
+            <text x="132" y="264" font-size="12" fill="#33475b">time t + &#916;t: steeper (strain-rate up), mid-length velocity unchanged (mean acceleration &#8776; 0)</text>
           </svg>
-          <figcaption><strong>Figure 1.</strong> Two snapshots of the velocity profile inside the specimen. Early in loading (dashed teal) the profile is still reshaping itself in time. Once equilibrium is reached (solid navy) the profile has frozen into a straight line running from \(v_1\) to \(v_2\): acceleration is zero everywhere, yet the profile keeps a nonzero slope, which is the strain-rate.</figcaption>
+          <figcaption><strong>Figure 1.</strong> Velocity profile inside the specimen at two instants of a varying-rate test. The faces accelerate in opposite directions (\(a_1\), \(a_2\)), so the profile tilts about its middle: the strain-rate (the slope) increases while the mean acceleration, and with it the face-stress difference of Eq. (4), stays near zero.</figcaption>
         </figure>
 
         <h2 id="s5">5. The paper&rsquo;s own evidence</h2>
@@ -212,7 +225,7 @@
           Section 3 is a derivation; Paper 2 backs it with measured SHPB records on a C54400 phosphor bronze-copper alloy. Two figures make the point from opposite directions:
         </p>
         <ul>
-          <li><strong>Fig. 14</strong> shows a test in which the front/back force-balance criterion (equilibrium) is satisfied while the instantaneous strain-rate is still visibly time-varying, exactly the frozen-but-sloped profile of Section 4.</li>
+          <li><strong>Fig. 14</strong> shows a test in which the front/back force-balance criterion (equilibrium) is satisfied while the instantaneous strain-rate is still visibly time-varying, exactly the balanced-faces, changing-slope situation of Sections 3 and 4.</li>
           <li><strong>Fig. 18(c)</strong> shows the converse case: a near-constant strain-rate recorded while the equilibrium criterion is <em>not</em> satisfied, confirming that a flat rate history is no guarantee of internal stress uniformity either.</li>
         </ul>
 
@@ -227,7 +240,7 @@
         </figure>
 
         <p>
-          Taken together, the two figures show equilibrium and rate-constancy moving independently of each other in the same dataset, which is the experimental counterpart of Eq. (3) telling only half the story. One caveat carried over from the underlying technique: the force-balance measure of Eq. (4) in the SHPB note is a necessary but not strictly sufficient proxy for true internal stress uniformity, a limitation the paper addresses by leaning on prior numerical validation of that criterion rather than treating it as exact.
+          Taken together, the two figures show equilibrium and rate-constancy moving independently of each other in the same dataset, which is the experimental counterpart of Eqs. (4) and (5): the face balance and the change of strain-rate are controlled by different quantities. One caveat carried over from the underlying technique: the force-balance measure of Eq. (4) in the SHPB note is a necessary but not strictly sufficient proxy for true internal stress uniformity, a limitation the paper addresses by leaning on prior numerical validation of that criterion rather than treating it as exact. Eq. (6) above states the size of the remaining internal non-uniformity when the strain-rate varies.
         </p>
 
         <h2 id="s6">6. Why it matters</h2>
@@ -240,7 +253,7 @@
 
         <h2 id="s7">7. Takeaway</h2>
         <p>
-          Strain-rate and acceleration are two different partial derivatives of the same velocity field, one along the specimen&rsquo;s length, one in time, and the equation of motion ties dynamic stress equilibrium only to the second. A specimen can therefore be internally stress-equilibrated while its strain-rate keeps changing, because equilibrium only requires the velocity profile&rsquo;s <em>shape</em> to stop evolving, not to be flat. Paper 2 shows this is not a corner case: it is common enough in real SHPB records (Fig. 14) that discarding varying-rate data on principle throws away information the physics never required removing, and using it instead is what lets the paper build a more accurate, more densely-supported flow stress equation.
+          The SHPB equilibrium check compares the stresses on the two faces of the specimen, and by the equation of motion that difference is set by the <em>mean</em> acceleration of the specimen. The change of strain-rate is set by the <em>difference</em> between the accelerations of the two faces. The two are independent, so a specimen can pass the equilibrium check while its strain-rate keeps changing; the price is a small inertial non-uniformity inside the specimen, \(\rho_0 L_0^2\ddot\varepsilon/12\) on average, the classical axial inertia term of Davies and Hunter (1963), which can itself be checked point by point. Paper 2 shows this is not a corner case: it is common enough in real SHPB records (Fig. 14) that discarding varying-rate data on principle throws away information the physics never required removing, and using it instead is what lets the paper build a more accurate, more densely-supported flow stress equation.
         </p>
 
         <h2 id="refs">References</h2>
@@ -248,6 +261,8 @@
           <li>Huang, X., &amp; Li, Q. M. (2025). Determination of dynamic flow stress equation based on discrete experimental data: Part 1 &mdash; Methodology and the dependence of dynamic flow stress on strain-rate. <em>International Journal of Impact Engineering</em>, 206, 105403. <a href="https://doi.org/10.1016/j.ijimpeng.2025.105403" target="_blank" rel="noopener">https://doi.org/10.1016/j.ijimpeng.2025.105403</a></li>
           <li>Huang, X., &amp; Li, Q. M. (2023). The legitimacy of decoupled dynamic flow stress equations and their representation based on discrete experimental data. <em>International Journal of Impact Engineering</em>, 173, 104453. <a href="https://doi.org/10.1016/j.ijimpeng.2022.104453" target="_blank" rel="noopener">https://doi.org/10.1016/j.ijimpeng.2022.104453</a></li>
           <li>Huang, X., &amp; Li, Q. M. (2025). Determination of dynamic flow stress equation based on discrete experimental data: Part 2 &mdash; Dynamic flow stress depending on strain, strain-rate and temperature. <em>International Journal of Impact Engineering</em>, 206, 105432. <a href="https://doi.org/10.1016/j.ijimpeng.2025.105432" target="_blank" rel="noopener">https://doi.org/10.1016/j.ijimpeng.2025.105432</a></li>
+          <li>Davies, E. D. H., &amp; Hunter, S. C. (1963). The dynamic compression testing of solids by the method of the split Hopkinson pressure bar. <em>Journal of the Mechanics and Physics of Solids</em>, 11, 155&ndash;179. <a href="https://doi.org/10.1016/0022-5096(63)90050-4" target="_blank" rel="noopener">https://doi.org/10.1016/0022-5096(63)90050-4</a></li>
+          <li>Malinowski, J. Z., &amp; Klepaczko, J. R. (1986). A unified analytic and numerical approach to specimen behaviour in the split-Hopkinson pressure bar. <em>International Journal of Mechanical Sciences</em>, 28, 381&ndash;391. <a href="https://doi.org/10.1016/0020-7403(86)90057-3" target="_blank" rel="noopener">https://doi.org/10.1016/0020-7403(86)90057-3</a></li>
         </ol>
         <p class="na-keywords">For the wave-mechanics side (data-reduction equations, the force-balance equilibrium measure, pulse shaping), see the <a href="note_shpb.html">Split Hopkinson Bar note</a>.</p>
 
