@@ -236,3 +236,14 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 });
+
+/* ── Fold the long profile sections on phones ──
+   The sections are open in the HTML, so they stay readable without scripts. */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!window.matchMedia('(max-width: 720px)').matches) return;
+  var secs = document.querySelectorAll('details.pi-sec');
+  if (!secs.length) return;
+  secs.forEach(function (d) { d.open = false; });
+  var target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target) target.scrollIntoView();
+});
