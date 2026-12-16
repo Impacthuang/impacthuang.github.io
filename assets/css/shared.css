@@ -643,14 +643,14 @@ h1,h2,h3,h4,h5 { line-height: 1.2; }
 .stu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .stu-card {
   background: #fff; border: 1px solid var(--border); border-radius: var(--r);
-  padding: 22px 24px; transition: var(--t);
+  padding: 28px 30px; transition: var(--t);
 }
 .stu-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
 .stu-top {
   display: flex; align-items: baseline; justify-content: space-between;
   gap: 12px; margin-bottom: 8px;
 }
-.stu-name { font-size: 16px; font-weight: 700; color: var(--navy); }
+.stu-name { font-size: 20px; font-weight: 700; color: var(--navy); }
 /* Optional portrait beside the name; initials stand in when there is no photo. */
 .stu-top.has-photo { align-items: center; }
 .stu-id { display: flex; align-items: center; gap: 14px; min-width: 0; }
@@ -663,16 +663,16 @@ h1,h2,h3,h4,h5 { line-height: 1.2; }
   background: var(--bg-alt); color: var(--muted); font-size: 18px; font-weight: 600; letter-spacing: .5px;
 }
 .stu-years {
-  flex-shrink: 0; font-size: 11.5px; font-weight: 600; color: var(--muted);
+  flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--muted);
   background: var(--bg-alt); border: 1px solid var(--border);
   border-radius: 20px; padding: 3px 10px; white-space: nowrap;
 }
-.stu-area { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+.stu-area { font-size: 15.5px; color: var(--muted); line-height: 1.65; }
 .stu-paper {
   margin-top: 11px; padding: 9px 12px;
   background: var(--bg-alt); border-left: 2px solid var(--accent);
   border-radius: 0 var(--r) var(--r) 0;
-  font-size: 12.5px; color: var(--muted); line-height: 1.6;
+  font-size: 14px; color: var(--muted); line-height: 1.6;
 }
 .stu-paper-lbl {
   display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .8px;
@@ -682,7 +682,7 @@ h1,h2,h3,h4,h5 { line-height: 1.2; }
 .stu-paper a:hover { text-decoration: underline; }
 .stu-paper .stu-paper-item + .stu-paper-item { margin-top: 4px; }
 .stu-now {
-  margin-top: 12px; font-size: 13px; font-weight: 600; color: var(--navy);
+  margin-top: 14px; font-size: 15px; font-weight: 600; color: var(--navy);
   display: flex; align-items: center; gap: 7px;
 }
 .stu-now i { color: var(--accent); font-size: 11px; }
@@ -1262,10 +1262,15 @@ h1, h2, h3,
 
 /* Professor profile on the People page: portrait beside the contact block,
    then plain dated lists, one heading per list. */
-.pi-head { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
-.pi-photo { width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--border); }
-.pi-name { font-size: 28px; font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 12px; }
-.pi-lines { font-size: 15.5px; line-height: 1.8; color: var(--text); }
+.pi-head {
+  display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center;
+  background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 40px;
+}
+.pi-photo { width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--border); background: #fff; }
+.pi-head .stat-num { font-size: 38px; }
+.pi-head .stat-lbl { font-size: 14px; }
+.pi-name { font-size: 36px; font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 16px; }
+.pi-lines { font-size: 17.5px; line-height: 1.8; color: var(--text); }
 .pi-lines a { color: var(--link); font-weight: 600; }
 .pi-lines a:hover { text-decoration: underline; }
 .pi h3 {
@@ -1284,9 +1289,22 @@ h1, h2, h3,
 .pi-cols li { break-inside: avoid; padding-left: 16px; position: relative; }
 .pi-cols li::before { content: ''; position: absolute; left: 0; top: 14px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 @media (max-width: 720px) {
-  .pi-head { grid-template-columns: 1fr; gap: 22px; }
-  .pi-photo { max-width: 220px; }
+  .pi-head { grid-template-columns: 1fr; gap: 24px; padding: 24px; }
+  .pi-photo { max-width: 280px; }
+  .pi-name { font-size: 28px; }
+  .pi-lines { font-size: 15.5px; }
   .pi-cols { columns: 1; }
+}
+
+/* Student card with a portrait: photo on the left, text beside it. */
+.stu-grid.stu-grid-1 { grid-template-columns: 1fr; }
+.stu-card.stu-wide { display: flex; gap: 32px; align-items: flex-start; }
+.stu-wide .stu-photo { width: 200px; height: 200px; border-radius: var(--r); }
+.stu-wide .stu-body { flex: 1; min-width: 0; }
+.stu-wide .stu-top { flex-wrap: wrap; }
+@media (max-width: 560px) {
+  .stu-card.stu-wide { flex-direction: column; }
+  .stu-wide .stu-photo { width: 140px; height: 140px; }
 }
 
 /* "Show all" button under a shortened list */
