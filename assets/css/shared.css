@@ -1317,26 +1317,6 @@ h1, h2, h3,
 #professor, #students { scroll-margin-top: 90px; }
 .stu-h3 { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
 
-/* People landing page: one large link per part, stacked. */
-.people-index { display: flex; flex-direction: column; gap: 24px; }
-.people-link {
-  display: flex; align-items: center; gap: 32px; padding: 32px 36px;
-  background: #fff; border: 1px solid var(--border); border-radius: var(--r-lg); transition: var(--t);
-}
-.people-link:hover { border-color: var(--link); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
-.people-thumb { width: 150px; height: 150px; object-fit: cover; object-position: center top; border-radius: var(--r); border: 1px solid var(--border); flex-shrink: 0; }
-.people-thumbs { display: flex; gap: 10px; flex-shrink: 0; }
-.people-thumbs .people-thumb { width: 70px; height: 150px; }
-.people-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
-.people-title { font-size: 30px; font-weight: 600; font-family: var(--serif); color: var(--navy); line-height: 1.2; }
-.people-link:hover .people-title { color: var(--link); }
-.people-desc { font-size: 16.5px; color: var(--muted); line-height: 1.6; }
-.people-link > i { font-size: 20px; color: var(--link); flex-shrink: 0; }
-@media (max-width: 640px) {
-  .people-link { flex-direction: column; align-items: flex-start; gap: 18px; padding: 24px; }
-  .people-link > i { display: none; }
-}
-
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
 [hidden] { display: none !important; }
