@@ -5,7 +5,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Research streams of the IMPACT-X Lab: data-driven dynamic constitutive modeling, lithium-ion battery impact safety and prognostics, and impact mechanics.">
+  <meta name="description" content="Research streams of the IMPACT-X Lab: lithium-ion battery impact safety and degradation, data-driven constitutive modeling of metals, and impact mechanics of structures.">
   <title>Research — IMPACT-X Lab</title>
   <link rel="canonical" href="https://impacthuang.github.io/research.html">
   <link rel="icon" href="favicon.ico?v={{ site.time | date: '%s' }}" sizes="any">
@@ -17,15 +17,15 @@
   <meta property="og:site_name" content="IMPACT-X Lab">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Research">
-  <meta property="og:description" content="Research streams of the IMPACT-X Lab: data-driven dynamic constitutive modeling, lithium-ion battery impact safety and prognostics, and impact mechanics.">
+  <meta property="og:description" content="Research streams of the IMPACT-X Lab: lithium-ion battery impact safety and degradation, data-driven constitutive modeling of metals, and impact mechanics of structures.">
   <meta property="og:url" content="https://impacthuang.github.io/research.html">
   <meta property="og:image" content="https://impacthuang.github.io/assets/img/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IMPACT-X Lab, Dongguk University: impact mechanics and data-driven constitutive modeling">
+  <meta property="og:image:alt" content="IMPACT-X Lab, Dongguk University">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Research">
-  <meta name="twitter:description" content="Research streams of the IMPACT-X Lab: data-driven dynamic constitutive modeling, lithium-ion battery impact safety and prognostics, and impact mechanics.">
+  <meta name="twitter:description" content="Research streams of the IMPACT-X Lab: lithium-ion battery impact safety and degradation, data-driven constitutive modeling of metals, and impact mechanics of structures.">
   <meta name="twitter:image" content="https://impacthuang.github.io/assets/img/og-cover.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +41,7 @@
   <div class="container">
     <div class="bc"><a href="index.html">Home</a><span>/</span>Research</div>
     <h1>Research</h1>
-    <p>Three research areas: dynamic constitutive modeling of metals, battery impact safety, and impact mechanics of structures. New to the field? Start with the <a href="notes.html">Technical Notes &amp; Glossary</a>.</p>
+    <p>Three research areas: battery impact safety, which is the main line of the lab, dynamic constitutive modeling of metals, and impact mechanics of structures. New to the field? Start with the <a href="notes.html">Technical Notes &amp; Glossary</a>.</p>
   </div>
 </div>
 
@@ -50,22 +50,6 @@
 
     <div class="res-overview-grid">
 
-      <!-- Card 1: Constitutive Modeling (CORE) -->
-      <div class="res-ov-card">
-        <div class="roc-img">
-          <img width="670" height="404" src="assets/img/research/card-metals.webp" alt="Flow stress surface over plastic strain and strain rate, compared with test data" loading="lazy" decoding="async">
-          <div class="roc-overlay"></div>
-          <div class="roc-label">Dynamic<br>Constitutive<br>Modeling</div>
-        </div>
-        <div class="roc-body">
-          <div style="margin-bottom:10px;"><span class="tag tag-accent">Metals</span></div>
-          <p>A crash or impact simulation is only as good as its <a class="term" href="notes.html#flow-stress">flow stress</a> model. We determine that model from discrete dynamic test data, using <a class="term" href="notes.html#svd">SVD</a>/<a class="term" href="notes.html#cp-decomposition">CP tensor decomposition</a> to test whether a decoupled (<a class="term" href="notes.html#johnson-cook">Johnson&ndash;Cook</a>-type) form is admissible and to extrapolate beyond the calibrated <a class="term" href="notes.html#strain-rate">strain-rate</a> range (<a class="term" href="notes.html#tedi-fs">TEDI-FS</a>). Scope: isotropic metals under J2 plasticity.</p>
-          <div class="roc-papers"><strong>First-authored papers</strong> · International Journal of Impact Engineering (Q1) · 2023–2026</div>
-          <a href="research-constitutive-modeling.html" class="btn btn-primary">Explore →</a>
-        </div>
-      </div>
-
-      <!-- Card 2: Battery PHM -->
       <div class="res-ov-card">
         <div class="roc-img">
           <img width="1274" height="706" src="assets/img/research/card-batteries.webp" alt="18650 lithium-ion cells after drop-weight impact at increasing velocity" loading="lazy" decoding="async">
@@ -80,7 +64,20 @@
         </div>
       </div>
 
-      <!-- Card 3: Impact Mechanics (earlier & collaborative work) -->
+      <div class="res-ov-card">
+        <div class="roc-img">
+          <img width="653" height="404" src="assets/img/research/card-metals.webp" alt="Flow stress surface over plastic strain and strain rate, compared with test data" loading="lazy" decoding="async">
+          <div class="roc-overlay"></div>
+          <div class="roc-label">Dynamic<br>Constitutive<br>Modeling</div>
+        </div>
+        <div class="roc-body">
+          <div style="margin-bottom:10px;"><span class="tag tag-accent">Metals</span></div>
+          <p>A crash or impact simulation is only as good as its <a class="term" href="notes.html#flow-stress">flow stress</a> model. We determine that model from discrete dynamic test data, using <a class="term" href="notes.html#svd">SVD</a>/<a class="term" href="notes.html#cp-decomposition">CP tensor decomposition</a> to test whether a decoupled (<a class="term" href="notes.html#johnson-cook">Johnson&ndash;Cook</a>-type) form is admissible and to extrapolate beyond the calibrated <a class="term" href="notes.html#strain-rate">strain-rate</a> range (<a class="term" href="notes.html#tedi-fs">TEDI-FS</a>). Scope: isotropic metals under J2 plasticity.</p>
+          <div class="roc-papers"><strong>First-authored papers</strong> · International Journal of Impact Engineering (Q1) · 2023–2026</div>
+          <a href="research-constitutive-modeling.html" class="btn btn-primary">Explore →</a>
+        </div>
+      </div>
+
       <div class="res-ov-card">
         <div class="roc-img">
           <img width="888" height="500" src="assets/img/research/card-structures.webp" alt="High-speed camera frame of a projectile perforating a laminated plate" loading="lazy" decoding="async">
@@ -101,7 +98,7 @@
     <div class="method-strip">
       <div class="method-strip-text">
         <h3>Methodological Toolkit</h3>
-        <p><strong>Metals:</strong> SVD and <a class="term" href="note_nncp.html">non-negative CP decomposition</a> with neural networks, calibrated on <a class="term" href="notes.html#shpb">SHPB</a> and <a class="term" href="notes.html#taylor-hopkinson">Taylor&ndash;Hopkinson</a> tests. <strong>Batteries:</strong> drop-weight and high-velocity impact tests, acoustic emission with deep learning, and coupled mechanical&ndash;electrochemical FEM. <strong>Structures:</strong> high-velocity impact tests on plates, composites, and sandwich structures, with neural-network surrogate models for perforation and residual velocity.</p>
+        <p><strong>Batteries:</strong> drop-weight and high-velocity impact tests, acoustic emission with deep learning, and coupled mechanical&ndash;electrochemical FEM. <strong>Metals:</strong> SVD and <a class="term" href="note_nncp.html">non-negative CP decomposition</a> with neural networks, calibrated on <a class="term" href="notes.html#shpb">SHPB</a> and <a class="term" href="notes.html#taylor-hopkinson">Taylor&ndash;Hopkinson</a> tests. <strong>Structures:</strong> high-velocity impact tests on plates, composites, and sandwich structures, with neural-network surrogate models for perforation and residual velocity.</p>
         <p style="margin-top:12px;"><a href="notes.html">Background on these methods: Technical Notes &amp; Glossary &rarr;</a></p>
       </div>
     </div>

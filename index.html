@@ -5,7 +5,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Data-driven dynamic constitutive modeling and lithium-ion battery impact safety.">
+  <meta name="description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Impact damage, safety and degradation of lithium-ion batteries, with data-driven flow stress modeling of metals and impact mechanics of structures.">
   <title>IMPACT-X Lab — Dongguk University</title>
   <link rel="canonical" href="https://impacthuang.github.io/">
   <link rel="icon" href="favicon.ico?v={{ site.time | date: '%s' }}" sizes="any">
@@ -17,15 +17,15 @@
   <meta property="og:site_name" content="IMPACT-X Lab">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="IMPACT-X Lab — Dongguk University">
-  <meta property="og:description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Data-driven dynamic constitutive modeling and lithium-ion battery impact safety.">
+  <meta property="og:description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Impact damage, safety and degradation of lithium-ion batteries, with data-driven flow stress modeling of metals and impact mechanics of structures.">
   <meta property="og:url" content="https://impacthuang.github.io/">
   <meta property="og:image" content="https://impacthuang.github.io/assets/img/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IMPACT-X Lab, Dongguk University: impact mechanics and data-driven constitutive modeling">
+  <meta property="og:image:alt" content="IMPACT-X Lab, Dongguk University">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="IMPACT-X Lab — Dongguk University">
-  <meta name="twitter:description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Data-driven dynamic constitutive modeling and lithium-ion battery impact safety.">
+  <meta name="twitter:description" content="IMPACT-X Lab at Dongguk University, led by Prof. Xianglin Huang. Impact damage, safety and degradation of lithium-ion batteries, with data-driven flow stress modeling of metals and impact mechanics of structures.">
   <meta name="twitter:image" content="https://impacthuang.github.io/assets/img/og-cover.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,12 +45,12 @@
         "image": "https://impacthuang.github.io/assets/img/og-cover.jpg",
         "jobTitle": ["Professor", "Principal Investigator"],
         "knowsAbout": [
+          "Lithium-ion battery safety",
           "Impact mechanics",
           "Dynamic constitutive modeling",
           "Flow stress",
           "Split Hopkinson pressure bar",
           "Tensor decomposition",
-          "Lithium-ion battery safety",
           "Prognostics and health management"
         ],
         "worksFor": [
@@ -101,7 +101,7 @@
     <div class="lab-eyebrow">Department of Mechanical, Robotics and Energy Engineering &middot; Dongguk University</div>
     <h1 class="lab-name">IMPACT-<span>X</span> Lab</h1>
     <p class="lab-full">Intelligent Mechanics, Protection and Crash Technology Laboratory</p>
-    <p class="lab-lead">We study how X deforms, fails and degrades under impact and extreme loading, where X ranges from metals and composite structures to lithium-ion batteries.</p>
+    <p class="lab-lead">We study how impact damages lithium-ion batteries, from mechanical failure to the degradation that follows. X also stands for the metals and structures we test and model under extreme loading.</p>
   </div>
 </section>
 
@@ -110,7 +110,8 @@
   <div class="container lab-intro-grid">
     <div class="lab-intro-text">
       <h2 class="s-title">Welcome</h2>
-      <p>Crash, impact, and perforation simulations all hinge on one question: how does a material flow at extreme strain rates? We develop data-driven methods that let experimental data, rather than assumed model forms, determine the flow stress of metals. Separately, we work on detecting latent impact damage in lithium-ion batteries.</p>
+      <p>A lithium-ion cell can take an impact, show little or no outside damage, and still be changed inside. Our main work is on such cells: how they fail, how the damage can be detected, and what it means for their safety and later life.</p>
+      <p>We also determine the flow stress of metals at high strain rates directly from test data, and study how plates, composites and sandwich structures respond to impact.</p>
       <div class="lab-pi">
         <div class="lab-pi-name">Prof. Xianglin Huang</div>
         <p class="lab-pi-pos">
@@ -134,22 +135,11 @@
 <section class="section alt">
   <div class="container">
     <h2 class="s-title">Three Research Areas</h2>
-    <p class="s-sub">The lab works on three areas, each with its own questions, methods, and validation.</p>
+    <p class="s-sub">Battery impact is the main line of the lab. Metals and structures are independent areas with their own questions, methods, and validation.</p>
 
-    <div class="res-grid">
+    <div class="res-grid res-grid-lead">
 
-      <div class="res-card">
-        <div class="rc-img"><img width="670" height="404" src="assets/img/research/card-metals.webp" alt="Flow stress surface over plastic strain and strain rate, compared with test data" loading="lazy" decoding="async"></div>
-        <div class="rc-body">
-          <div class="rc-tag"><span class="tag tag-accent">Metals</span></div>
-          <div class="rc-title">Data-Driven Constitutive Modeling</div>
-          <div class="rc-desc">A crash or impact simulation is only as good as its <a class="term" href="notes.html#flow-stress">flow stress</a> model. We determine that model from discrete dynamic test data, using <a class="term" href="notes.html#svd">SVD</a>/<a class="term" href="notes.html#cp-decomposition">CP tensor decomposition</a> to test whether a decoupled (<a class="term" href="notes.html#johnson-cook">Johnson&ndash;Cook</a>-type) form is admissible and to extrapolate beyond the calibrated <a class="term" href="notes.html#strain-rate">strain-rate</a> range (<a class="term" href="notes.html#tedi-fs">TEDI-FS</a>). Scope: isotropic metals under J2 plasticity.</div>
-          <div class="rc-meta"><strong>First-authored papers in IJIE</strong> &nbsp;·&nbsp; 2023–2026</div>
-          <a href="research-constitutive-modeling.html" class="btn btn-outline">Learn More →</a>
-        </div>
-      </div>
-
-      <div class="res-card">
+      <div class="res-card res-card-lead">
         <div class="rc-img"><img width="1274" height="706" src="assets/img/research/card-batteries.webp" alt="18650 lithium-ion cells after drop-weight impact at increasing velocity" loading="lazy" decoding="async"></div>
         <div class="rc-body">
           <div class="rc-tag"><span class="tag tag-blue">Batteries</span></div>
@@ -157,6 +147,17 @@
           <div class="rc-desc">Lithium-ion cells can carry latent impact damage that shows no external sign. This stream characterizes failure modes and energy thresholds under impact, detects damage in real time from <a class="term" href="notes.html#acoustic-emission">acoustic emission</a> with deep learning, and links mechanical damage to electrochemical degradation with <a class="term" href="notes.html#multiphysics-fem">multiphysics FEM</a>.</div>
           <div class="rc-meta"><strong>Papers</strong> in JPS, JES, EFA, JMST &nbsp;·&nbsp; 2026</div>
           <a href="research-battery-phm.html" class="btn btn-outline">Learn More →</a>
+        </div>
+      </div>
+
+      <div class="res-card">
+        <div class="rc-img"><img width="653" height="404" src="assets/img/research/card-metals.webp" alt="Flow stress surface over plastic strain and strain rate, compared with test data" loading="lazy" decoding="async"></div>
+        <div class="rc-body">
+          <div class="rc-tag"><span class="tag tag-accent">Metals</span></div>
+          <div class="rc-title">Data-Driven Constitutive Modeling</div>
+          <div class="rc-desc">A crash or impact simulation is only as good as its <a class="term" href="notes.html#flow-stress">flow stress</a> model. We determine that model from discrete dynamic test data, using <a class="term" href="notes.html#svd">SVD</a>/<a class="term" href="notes.html#cp-decomposition">CP tensor decomposition</a> to test whether a decoupled (<a class="term" href="notes.html#johnson-cook">Johnson&ndash;Cook</a>-type) form is admissible and to extrapolate beyond the calibrated <a class="term" href="notes.html#strain-rate">strain-rate</a> range (<a class="term" href="notes.html#tedi-fs">TEDI-FS</a>). Scope: isotropic metals under J2 plasticity.</div>
+          <div class="rc-meta"><strong>First-authored papers in IJIE</strong> &nbsp;·&nbsp; 2023–2026</div>
+          <a href="research-constitutive-modeling.html" class="btn btn-outline">Learn More →</a>
         </div>
       </div>
 
@@ -173,17 +174,15 @@
 
     </div>
 
-    <div style="margin-top:32px; background:#fff; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:10px; padding:20px 26px; display:flex; flex-wrap:wrap; gap:20px; align-items:center;">
-      <div style="flex:1 1 340px; font-size:14.5px; color:var(--muted); line-height:1.72;">
-        <strong style="color:var(--navy);">Why constitutive modeling?</strong>
-        Every explicit finite element simulation of a crash, impact, or perforation event, whether in ABAQUS, LS-DYNA, or any other solver, needs a material model that tells the software how stress evolves with strain, strain rate, and temperature. The fidelity of the entire simulation is capped by the fidelity of that model. Making these models rigorous, data-driven, and validly extrapolable for metals is the core of this research; constitutive modeling of softer, more complex material classes is a separate, longer-term interest, not a current extension of this method.
-        <a href="research-constitutive-modeling.html" style="font-weight:600;">Learn more →</a>
+    <div class="why-box">
+      <div class="why-text">
+        <strong>Why battery impact?</strong>
+        Batteries in vehicles, aircraft and grid storage can be struck in a crash, a drop or a collision with debris. Mechanical damage can lead to an internal short circuit and thermal runaway, and a damaged cell is not always visible from outside. Deciding whether a struck cell is safe needs mechanics and electrochemistry together: the load that caused the damage, the damage itself, and the electrical behavior afterwards.
+        <a href="research-battery-phm.html">Learn more →</a>
       </div>
-      <figure style="margin:0; flex:0 1 220px;">
-        <img width="789" height="709" src="assets/img/scicomm/fem-crash-simulation.webp" alt="Finite element simulation of a three-car collision" style="width:100%; border-radius:8px; border:1px solid var(--border);" loading="lazy" decoding="async">
-        <figcaption style="font-size:11.5px; color:var(--muted); line-height:1.5; margin-top:6px;">
-          FE model of a three-car collision. Image: Matt Howard, Argonne National Laboratory, via <a href="https://commons.wikimedia.org/wiki/File:Crash-test_simulation_(3467719123).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>.
-        </figcaption>
+      <figure>
+        <img width="800" height="796" src="assets/img/research/drop-weight-setup.webp" alt="Drop-weight impact test on a lithium-ion cell with a high-speed camera" loading="lazy" decoding="async">
+        <figcaption>Drop-weight impact test on a cell, with high-speed imaging (<a href="https://doi.org/10.1016/j.est.2025.120037" target="_blank" rel="noopener"><em>J. Energy Storage</em> 150, 120037</a>).</figcaption>
       </figure>
     </div>
   </div>
@@ -195,23 +194,6 @@
     <h2 class="s-title">Selected Publications</h2>
 
     <div class="pub-cards">
-
-      <div class="pub-card">
-        <div class="pc-year">2026</div>
-        <div class="pc-body">
-          <div class="pc-title">
-            <a href="https://doi.org/10.1016/j.ijimpeng.2026.105863" target="_blank" rel="noopener">
-              Tensor-decomposition-based inverse characterization of flow stress for very-high strain-rate impact
-            </a>
-          </div>
-          <div class="pc-authors"><strong>Xianglin Huang</strong>, Q.M. Li*</div>
-          <div class="pc-journal">International Journal of Impact Engineering, Vol. 219, 105863</div>
-          <div class="pc-tags">
-            <span class="tag tag-accent">Metals</span>
-            <span class="badge">First Author</span>
-          </div>
-        </div>
-      </div>
 
       <div class="pub-card">
         <div class="pc-year">2026</div>
@@ -248,18 +230,18 @@
       </div>
 
       <div class="pub-card">
-        <div class="pc-year">2025</div>
+        <div class="pc-year">2026</div>
         <div class="pc-body">
           <div class="pc-title">
-            <a href="https://doi.org/10.1016/j.tws.2025.113685" target="_blank" rel="noopener">
-              Determination of residual velocity model of finite thickness material based on Artificial Neural Network
+            <a href="https://doi.org/10.1016/j.ijimpeng.2026.105863" target="_blank" rel="noopener">
+              Tensor-decomposition-based inverse characterization of flow stress for very-high strain-rate impact
             </a>
           </div>
-          <div class="pc-authors">Yunfei Deng, Yixu Lv, Xiaoyue Yang, Chunzhi Du, <strong>Xianglin Huang</strong>*</div>
-          <div class="pc-journal">Thin-Walled Structures, Vol. 216, Part B, 113685</div>
+          <div class="pc-authors"><strong>Xianglin Huang</strong>, Q.M. Li*</div>
+          <div class="pc-journal">International Journal of Impact Engineering, Vol. 219, 105863</div>
           <div class="pc-tags">
-            <span class="tag tag-navy">Structures</span>
-            <span class="badge">Corresponding Author</span>
+            <span class="tag tag-accent">Metals</span>
+            <span class="badge">First Author</span>
           </div>
         </div>
       </div>
@@ -277,6 +259,23 @@
           <div class="pc-tags">
             <span class="tag tag-accent">Metals</span>
             <span class="badge">First Author</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-card">
+        <div class="pc-year">2025</div>
+        <div class="pc-body">
+          <div class="pc-title">
+            <a href="https://doi.org/10.1016/j.tws.2025.113685" target="_blank" rel="noopener">
+              Determination of residual velocity model of finite thickness material based on Artificial Neural Network
+            </a>
+          </div>
+          <div class="pc-authors">Yunfei Deng, Yixu Lv, Xiaoyue Yang, Chunzhi Du, <strong>Xianglin Huang</strong>*</div>
+          <div class="pc-journal">Thin-Walled Structures, Vol. 216, Part B, 113685</div>
+          <div class="pc-tags">
+            <span class="tag tag-navy">Structures</span>
+            <span class="badge">Corresponding Author</span>
           </div>
         </div>
       </div>
