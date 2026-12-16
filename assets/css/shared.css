@@ -1260,6 +1260,35 @@ h1, h2, h3,
   .nav-links > li > a.active, .nav-links > li > a:hover { box-shadow: none; }
 }
 
+/* Professor profile on the People page: portrait beside the contact block,
+   then plain dated lists, one heading per list. */
+.pi-head { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
+.pi-photo { width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--border); }
+.pi-name { font-size: 28px; font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 12px; }
+.pi-lines { font-size: 15.5px; line-height: 1.8; color: var(--text); }
+.pi-lines a { color: var(--link); font-weight: 600; }
+.pi-lines a:hover { text-decoration: underline; }
+.pi h3 {
+  font-size: 20px; font-weight: 700; color: var(--navy);
+  margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+.pi p { font-size: 15.5px; line-height: 1.78; color: var(--text); margin-bottom: 14px; }
+.pi-list { list-style: none; margin: 0; padding: 0; }
+.pi-list li { font-size: 15px; line-height: 1.7; color: var(--text); padding: 4px 0; }
+.pi-list b { font-weight: 700; color: var(--navy); margin-right: 8px; }
+.pi-list span { color: var(--muted); }
+.pi-list a { color: var(--link); }
+.pi-list a:hover { text-decoration: underline; }
+.pi-sub { display: block; font-size: 14px; }
+.pi-cols { columns: 2; column-gap: 48px; }
+.pi-cols li { break-inside: avoid; padding-left: 16px; position: relative; }
+.pi-cols li::before { content: ''; position: absolute; left: 0; top: 14px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+@media (max-width: 720px) {
+  .pi-head { grid-template-columns: 1fr; gap: 22px; }
+  .pi-photo { max-width: 220px; }
+  .pi-cols { columns: 1; }
+}
+
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
 [hidden] { display: none !important; }
