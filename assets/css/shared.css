@@ -1353,6 +1353,8 @@ h1, h2, h3,
 .lab-welcome p { font-size: 18px; line-height: 1.75; color: var(--text); max-width: 900px; margin-bottom: 18px; }
 .lab-welcome p a { color: var(--link); font-weight: 600; }
 .lab-welcome .hero-actions { margin-top: 28px; }
+.lab-welcome { padding-bottom: 24px; }
+.hero.hero-pi { padding-top: 40px; border-top: 1px solid var(--border); }
 
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
