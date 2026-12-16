@@ -1320,22 +1320,33 @@ h1, h2, h3,
 /* Lab banner at the top of the home page: dark field with faint impact-wave
    rings drawn in CSS, lab name and department in white. */
 .lab-banner {
-  margin-top: var(--nav-h); padding: 96px 0 88px; color: #fff; overflow: hidden;
+  margin-top: var(--nav-h); padding: 84px 0 80px; color: #fff; overflow: hidden;
   background:
     repeating-radial-gradient(circle at 82% 50%, rgba(255,255,255,.085) 0 1.5px, transparent 1.5px 38px),
     linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 100% 46px,
     linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 46px 100%,
     linear-gradient(115deg, #0C1422 0%, #12294A 55%, #1F4E8C 100%);
 }
-.lab-name { font-family: var(--serif); font-size: 64px; font-weight: 600; line-height: 1.1; color: #fff; margin-bottom: 26px; letter-spacing: -.3px; }
-.lab-dept { font-size: 24px; line-height: 1.45; color: rgba(255,255,255,.88); }
+.lab-name { font-family: var(--serif); font-size: 68px; font-weight: 600; line-height: 1.1; color: #fff; margin-bottom: 14px; letter-spacing: -.3px; }
+.lab-eyebrow { font-size: 13.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #9DBDEA; margin-bottom: 18px; }
+.lab-name span { color: #7FB0F0; }
+.lab-full { font-family: var(--serif); font-size: 30px; line-height: 1.3; color: #fff; margin-bottom: 20px; }
+.lab-lead { font-size: 19px; line-height: 1.6; color: rgba(255,255,255,.86); max-width: 760px; margin-bottom: 28px; }
+.lab-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.lab-chips span {
+  font-size: 15.5px; color: rgba(255,255,255,.92); padding: 8px 15px;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.26); border-radius: var(--r-lg);
+}
+.lab-chips b { font-size: 18px; font-weight: 700; color: #9DBDEA; }
 .hero.hero-below { padding-top: 64px; min-height: 0; }
 .hero-content .hero-name { font-family: var(--serif); font-size: 58px; font-weight: 600; letter-spacing: -.2px; color: var(--navy); line-height: 1.08; margin-bottom: 14px; }
 .hero-content .hero-name span { color: var(--navy); }
 @media (max-width: 720px) {
   .lab-banner { padding: 56px 0 52px; }
   .lab-name { font-size: 40px; margin-bottom: 18px; }
-  .lab-dept { font-size: 18px; }
+  .lab-full { font-size: 22px; }
+  .lab-lead { font-size: 16.5px; }
+  .lab-eyebrow { font-size: 11.5px; letter-spacing: 1.2px; }
   .hero-content .hero-name { font-size: 40px; }
 }
 
