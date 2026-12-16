@@ -1350,6 +1350,10 @@ h1, h2, h3,
   .hero-content .hero-name { font-size: 40px; }
 }
 
+.lab-welcome p { font-size: 18px; line-height: 1.75; color: var(--text); max-width: 900px; margin-bottom: 18px; }
+.lab-welcome p a { color: var(--link); font-weight: 600; }
+.lab-welcome .hero-actions { margin-top: 28px; }
+
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
 [hidden] { display: none !important; }
