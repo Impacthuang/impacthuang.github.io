@@ -1317,6 +1317,28 @@ h1, h2, h3,
 #professor, #students { scroll-margin-top: 90px; }
 .stu-h3 { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
 
+/* Lab banner at the top of the home page: dark field with faint impact-wave
+   rings drawn in CSS, lab name and department in white. */
+.lab-banner {
+  margin-top: var(--nav-h); padding: 96px 0 88px; color: #fff; overflow: hidden;
+  background:
+    repeating-radial-gradient(circle at 82% 50%, rgba(255,255,255,.085) 0 1.5px, transparent 1.5px 38px),
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 100% 46px,
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 46px 100%,
+    linear-gradient(115deg, #0C1422 0%, #12294A 55%, #1F4E8C 100%);
+}
+.lab-name { font-family: var(--serif); font-size: 64px; font-weight: 600; line-height: 1.1; color: #fff; margin-bottom: 26px; letter-spacing: -.3px; }
+.lab-dept { font-size: 24px; line-height: 1.45; color: rgba(255,255,255,.88); }
+.hero.hero-below { padding-top: 64px; min-height: 0; }
+.hero-content .hero-name { font-family: var(--serif); font-size: 58px; font-weight: 600; letter-spacing: -.2px; color: var(--navy); line-height: 1.08; margin-bottom: 14px; }
+.hero-content .hero-name span { color: var(--navy); }
+@media (max-width: 720px) {
+  .lab-banner { padding: 56px 0 52px; }
+  .lab-name { font-size: 40px; margin-bottom: 18px; }
+  .lab-dept { font-size: 18px; }
+  .hero-content .hero-name { font-size: 40px; }
+}
+
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
 [hidden] { display: none !important; }
