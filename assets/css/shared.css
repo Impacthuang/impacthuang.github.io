@@ -1307,6 +1307,16 @@ h1, h2, h3,
   .stu-wide .stu-photo { width: 140px; height: 140px; }
 }
 
+/* Jump links under a page title, for a page that holds several parts. */
+.page-jump { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.page-jump a {
+  font-size: 16px; font-weight: 600; color: var(--link);
+  background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 8px 22px;
+}
+.page-jump a:hover { border-color: var(--link); }
+#professor, #students { scroll-margin-top: 90px; }
+.stu-h3 { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+
 /* "Show all" button under a shortened list */
 .show-more { margin-top: 24px; }
 [hidden] { display: none !important; }
