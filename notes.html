@@ -72,7 +72,7 @@
         <h3>Three ways to get from data to an equation</h3>
         <p>The conventional route on the left picks a fixed formula in advance, the <a href="#johnson-cook" class="term">Johnson-Cook model</a> being the usual choice, and fits its constants to the measurements. It is fast and every solver accepts it, but the form of the equation is decided before the data is looked at, so whatever the material does that the formula cannot express is lost.</p>
         <p>The machine learning route in the middle drops the fixed form and trains a network directly on the data. It fits well inside the tested range and gives little confidence outside it, which is exactly where impact problems live.</p>
-        <p>The third route keeps the discrete data as the primary object. Measurements are first screened for validity, then <a href="#svd" class="term">SVD</a> or <a href="#cp-decomposition" class="term">CP decomposition</a> is used to separate the underlying structure from the noise, and an <a href="#ann" class="term">artificial neural network</a> handles the non-ideal data whose strain rate was never really constant. This is the line of work that became <a href="#tedi-fs" class="term">TEDI-FS</a>, described on the <a href="research-constitutive-modeling.html">constitutive modeling</a> page.</p>
+        <p>The third route keeps the discrete data as the primary object. Measurements are first screened for validity, then <a href="#svd" class="term">SVD</a> or <a href="#cp-decomposition" class="term">CP decomposition</a> is used to separate the underlying structure from the noise, and an <a href="#ann" class="term">artificial neural network</a> handles the non-ideal data whose strain rate was never really constant. This is the line of work that became <a href="#tedi-fs" class="term">TEDI-FS</a>, described on the <a href="research-constitutive-modeling.html">dynamic flow stress modeling</a> page.</p>
       </div>
     </div>
 
@@ -186,7 +186,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, the flow stress series in <em>International Journal of Impact Engineering</em>: <a href="publications.html#pub-6">173 (2023) 104453</a>, <a href="publications.html#pub-11">206 (2025) 105403, Part 1</a>, <a href="publications.html#pub-10">206 (2025) 105432, Part 2</a>, and <a href="publications.html#pub-17">219 (2026) 105863</a>.</div>
         </div>
-        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a></div>
+        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a></div>
       </div>
 
       <div class="gl-entry" id="shpb">
@@ -198,7 +198,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, <a href="publications.html#pub-11"><em>Int. J. Impact Eng.</em> 206 (2025) 105403, Part 1</a> and <a href="publications.html#pub-10">206 (2025) 105432, Part 2</a>, in which the flow stress equation is determined from screened Hopkinson bar data rather than from a fitted curve.</div>
         </div>
-        <div class="gl-where">Full note: <a href="note_shpb.html">The Split Hopkinson Bar, with wave theory and reduction equations</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
+        <div class="gl-where">Full note: <a href="note_shpb.html">The Split Hopkinson Bar, with wave theory and reduction equations</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
       </div>
 
       <div class="gl-entry" id="taylor-hopkinson">
@@ -209,7 +209,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, <a href="publications.html#pub-17"><em>Int. J. Impact Eng.</em> 219 (2026) 105863</a>, where Taylor-Hopkinson tests supply the very-high-rate measurements used to validate the extrapolation.</div>
         </div>
-        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
+        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
       </div>
 
       <div class="gl-entry" id="strain-rate">
@@ -221,14 +221,14 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, <a href="publications.html#pub-11"><em>Int. J. Impact Eng.</em> 206 (2025) 105403, Part 1</a> for the rate dependence itself, and <a href="publications.html#pub-17">219 (2026) 105863</a> for the extrapolation beyond the tested band.</div>
         </div>
-        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
+        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
       </div>
 
       <div class="gl-entry" id="dif">
         <div class="gl-term">DIF <span class="gl-abbr">(Dynamic Increase Factor)</span></div>
         <div class="gl-full">the strain rate sensitivity of strength, expressed as a ratio</div>
         <p class="gl-body">The ratio of the dynamic strength at a given strain rate to the quasi-static strength of the same material. It is a compact way of reporting strain rate sensitivity, and it is the quantity most often plotted when comparing materials, but it is defined against a reference condition that is not always stated consistently in the literature, which makes cross-study comparison less straightforward than it appears.</p>
-        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a></div>
+        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a></div>
       </div>
 
       <div class="gl-entry" id="johnson-cook">
@@ -240,7 +240,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Tested rather than assumed in Huang &amp; Li, <a href="publications.html#pub-6"><em>Int. J. Impact Eng.</em> 173 (2023) 104453</a>.</div>
         </div>
-        <div class="gl-where">Full note: <a href="note_constitutive.html">Common Constitutive Models</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
+        <div class="gl-where">Full note: <a href="note_constitutive.html">Common Constitutive Models</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
       </div>
 
       <div class="gl-entry" id="tedi-fs">
@@ -258,7 +258,7 @@
         <div class="gl-term">MAPE <span class="gl-abbr">(Mean Absolute Percentage Error)</span></div>
         <div class="gl-full">the standard accuracy metric in this flow stress work</div>
         <p class="gl-body">The average of the absolute differences between predicted and measured values, each expressed as a percentage of the measured value. It is used in preference to an absolute error metric because flow stress varies over a wide range across the test matrix, and a percentage measure weights the low-stress and high-stress regions comparably.</p>
-        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a></div>
+        <div class="gl-where">Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a></div>
       </div>
     </div>
 
@@ -275,7 +275,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, <a href="publications.html#pub-10"><em>Int. J. Impact Eng.</em> 206 (2025) 105432, Part 2</a>, where flow stress over strain, strain rate and temperature is treated as an order-3 tensor, and <a href="publications.html#pub-17">219 (2026) 105863</a>.</div>
         </div>
-        <div class="gl-where">Full notes: <a href="note_cp.html">CP Decomposition (CP-ALS)</a> &nbsp;·&nbsp; <a href="note_nncp.html">Non-negative CP</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a></div>
+        <div class="gl-where">Full notes: <a href="note_cp.html">CP Decomposition (CP-ALS)</a> &nbsp;·&nbsp; <a href="note_nncp.html">Non-negative CP</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a></div>
       </div>
 
       <div class="gl-entry" id="nncp">
@@ -299,7 +299,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Huang &amp; Li, <a href="publications.html#pub-6"><em>Int. J. Impact Eng.</em> 173 (2023) 104453</a>, where the singular values of two-way flow stress data are used to test whether a decoupled equation is legitimate for a given material.</div>
         </div>
-        <div class="gl-where">Full note: <a href="note_svd.html">Singular Value Decomposition, with derivation and worked example</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
+        <div class="gl-where">Full note: <a href="note_svd.html">Singular Value Decomposition, with derivation and worked example</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research.html">Research</a></div>
       </div>
 
       <div class="gl-entry" id="ann">
@@ -311,7 +311,7 @@
           <span class="gl-src-lbl">From our papers</span>
           <div class="gl-src-item">Reconstruction step in Huang &amp; Li, <a href="publications.html#pub-10"><em>Int. J. Impact Eng.</em> 206 (2025) 105432, Part 2</a>. Used as a surrogate model in Deng, Yang &amp; Huang, <a href="publications.html#pub-7"><em>Thin-Walled Structures</em> 203 (2024) 112161</a> and Deng et al., <a href="publications.html#pub-9"><em>Thin-Walled Structures</em> 216 Part B (2025) 113685</a>.</div>
         </div>
-        <div class="gl-where">Full note: <a href="note_ml.html">Neural Network Architectures</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Constitutive Modeling</a> &nbsp;·&nbsp; <a href="research-impact-dynamics.html">Impact Mechanics</a></div>
+        <div class="gl-where">Full note: <a href="note_ml.html">Neural Network Architectures</a> &nbsp;·&nbsp; Used on: <a href="research-constitutive-modeling.html">Dynamic Flow Stress Modeling</a> &nbsp;·&nbsp; <a href="research-impact-dynamics.html">Impact Mechanics</a></div>
       </div>
 
       <div class="gl-entry" id="cnn-bilstm">

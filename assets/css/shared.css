@@ -534,6 +534,7 @@ h1,h2,h3,h4,h5 { line-height: 1.2; }
 .pe-title a:hover { text-decoration: underline; color: var(--link-h); }
 .pe-authors { font-size: 13.5px; color: var(--muted); margin-bottom: 4px; line-height: 1.5; }
 .pe-authors strong { color: var(--text); font-weight: 600; }
+.au-stu { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .pe-journal { font-size: 13px; color: var(--muted); font-style: italic; }
 .pe-tags { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
 
@@ -1158,6 +1159,16 @@ img.zoom-in { cursor: zoom-in; }
 /* Skip-to-content link: visible only on keyboard focus */
 .skip-link{position:absolute;left:-9999px;top:0;z-index:10000;padding:.6rem 1rem;background:#0B1C34;color:#fff}
 .skip-link:focus{left:0}
+
+/* ── Join Us page ── */
+.join-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 28px; }
+.join-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.join-card { background: #fff; border: 1px solid var(--border); border-radius: var(--r-lg); padding: 28px 30px; transition: var(--t); }
+.join-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.join-card > i { font-size: 24px; color: var(--accent); margin-bottom: 14px; }
+.join-card h3 { font-size: 19px; font-weight: 700; color: var(--navy); margin: 10px 0 8px; line-height: 1.35; }
+.join-card p { font-size: 15px; color: var(--muted); line-height: 1.7; }
+@media (max-width: 900px) { .join-grid, .join-grid-3 { grid-template-columns: 1fr; } }
 
 /* Icons: self-hosted subset of Font Awesome Free 5.15.4 (CC BY 4.0 icons, https://fontawesome.com/license/free) */
 .fas,.fab,.far{display:inline-block;width:1em;height:1em;vertical-align:-.125em;background-color:currentColor;-webkit-mask:var(--fa) center/contain no-repeat;mask:var(--fa) center/contain no-repeat;font-style:normal}
