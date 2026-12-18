@@ -1168,6 +1168,7 @@ img.zoom-in { cursor: zoom-in; }
 .join-card > i { font-size: 24px; color: var(--accent); margin-bottom: 14px; }
 .join-card h3 { font-size: 19px; font-weight: 700; color: var(--navy); margin: 10px 0 8px; line-height: 1.35; }
 .join-card p { font-size: 15px; color: var(--muted); line-height: 1.7; }
+.s-sub a, .prospective-box p a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { .join-grid, .join-grid-3 { grid-template-columns: 1fr; } }
 
 /* Icons: self-hosted subset of Font Awesome Free 5.15.4 (CC BY 4.0 icons, https://fontawesome.com/license/free) */
